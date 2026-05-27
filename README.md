@@ -1,4 +1,5 @@
 # 🎓 EduCaps Lite — Smart Study Portal
+"A Generative AI-powered smart study portal built with Python and Streamlit."
 
 A Streamlit-based academic portal with AI, gamification, notes management and more.
 
@@ -80,3 +81,29 @@ Toggle with the 🌙 / ☀️ button in the top-right of every page.
 2. Go to https://share.streamlit.io
 3. Select your repo and set `app.py` as the entry point
 4. Add `GROQ_API_KEY` in the Streamlit Cloud secrets panel
+
+## 🛠️ Technologies Used
+
+### Language
+- Python 3.x
+
+### Framework & UI
+- Streamlit — multi-page web app framework
+
+### AI / Generative AI
+- Groq API — LLM inference (LLaMA model)
+- RAG (Retrieval-Augmented Generation) — Smart Search over notes
+
+### Database
+- SQLite — lightweight local database via `db.py`
+
+### Libraries
+- PyMuPDF (`fitz`) — PDF reading and text extraction
+- Streamlit Secrets — secure API key management
+
+### Deployment
+- Streamlit Cloud
+
+### Tools & Others
+- Git & GitHub — version control
+- VS Code — development environment
