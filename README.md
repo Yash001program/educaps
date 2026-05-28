@@ -104,6 +104,10 @@ Toggle with the 🌙 / ☀️ button in the top-right of every page.
 ### Deployment
 - Streamlit Cloud
 
+
 ### Tools & Others
 - Git & GitHub — version control
 - VS Code — development environment
+
+  ### OUTPUTS
+-<img width="1410" height="857" alt="Screenshot 2026-04-28 121516" src="https://github.com/user-attachments/assets/fd7869f0-093c-42d6-8b18-8a78f91e7e06" />
