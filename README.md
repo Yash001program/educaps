@@ -109,5 +109,15 @@ Toggle with the 🌙 / ☀️ button in the top-right of every page.
 - Git & GitHub — version control
 - VS Code — development environment
 
-  ### OUTPUTS
+ ### OUTPUTS
+  ## Login page
 -<img width="1410" height="857" alt="Screenshot 2026-04-28 121516" src="https://github.com/user-attachments/assets/fd7869f0-093c-42d6-8b18-8a78f91e7e06" />
+
+## Dashboard 
+<img width="1920" height="1080" alt="Screenshot 2026-04-28 121732" src="https://github.com/user-attachments/assets/f6824dba-6a31-4a70-bb17-4d4a2a3aebdf" />
+
+## AI Assistant 👨🏻‍💼
+<img width="1628" height="554" alt="Screenshot 2026-04-28 122740" src="https://github.com/user-attachments/assets/cb4acc6d-007f-4443-ad6b-8fcb9b419302" />
+
+## Gamification👾
+<img width="1785" height="692" alt="Screenshot 2026-04-28 122941" src="https://github.com/user-attachments/assets/e3b34549-aaf2-4666-ac2b-cbf792c8bc24" />
