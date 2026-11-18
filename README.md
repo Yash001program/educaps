@@ -104,6 +104,7 @@ Toggle with the 🌙 / ☀️ button in the top-right of every page.
 ### Deployment
 - Streamlit Cloud
 
+<<<<<<< HEAD
 
 ### Tools & Others
 - Git & GitHub — version control
@@ -121,3 +122,8 @@ Toggle with the 🌙 / ☀️ button in the top-right of every page.
 
 ## Gamification👾
 <img width="1785" height="692" alt="Screenshot 2026-04-28 122941" src="https://github.com/user-attachments/assets/e3b34549-aaf2-4666-ac2b-cbf792c8bc24" />
+=======
+### Tools & Others
+- Git & GitHub — version control
+- VS Code — development environment
+>>>>>>> 468a57c (Api restored)
